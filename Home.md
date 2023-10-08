@@ -11,7 +11,7 @@ Welcome to the Javenture wiki!
 |hzhu12|jzjshdhj|
 
 # Meetings
-1. [October 8, 2023]()
+1. [October 8, 2023](https://github.com/CMPUT301F23T23/Javenture/wiki/Meeting-Minutes-1:-Oct-8,-2023)
 
 # Project Milestones
 - Part 1:
