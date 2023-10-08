@@ -9,3 +9,15 @@ Welcome to the Javenture wiki!
 |jz25|wellszhang666|
 |lin19|lyyyzi|
 |hzhu12|jzjshdhj|
+
+# Meetings
+1. October 8, 2023
+
+# Project Milestones
+- Part 1:
+  - team.txt 
+- Part 2:
+  - Product Backlog
+  - UI Mockups  
+  - Storyboard
+  - CRC Cards
