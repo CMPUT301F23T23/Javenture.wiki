@@ -11,13 +11,13 @@ Welcome to the Javenture wiki!
 |hzhu12|jzjshdhj|
 
 # Meetings
-1. October 8, 2023
+1. [October 8, 2023]()
 
 # Project Milestones
 - Part 1:
-  - team.txt 
+  - [team.txt](https://github.com/CMPUT301F23T23/Javenture/blob/main/doc/team.txt)
 - Part 2:
-  - Product Backlog
+  - [Product Backlog](https://github.com/orgs/CMPUT301F23T23/projects/3)
   - UI Mockups  
   - Storyboard
   - CRC Cards
