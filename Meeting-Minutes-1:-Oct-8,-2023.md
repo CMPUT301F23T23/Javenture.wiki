@@ -9,7 +9,7 @@
 - [x] Frank
 
 ## Progress
-- Everyone updated product backlog
+- Everyone added user stories into the product backlog
 
 ## What To Work On
 - Qingrou, Jimmy, Ruilin: Designing UIs
