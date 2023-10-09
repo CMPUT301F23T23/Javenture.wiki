@@ -4,11 +4,14 @@
 | Responsibilities | Collaborators |
 |------------------|---------------|
 | Keeps a date of purchase or acquisition| HouseHoldItemsRepository|
-| Keeps a brief description of the item | |
+| Keeps a brief description of the item | Tag |
 | Keeps a name of a make of the item | |
 | Keeps a serial number of the item, if applicable | |
 | Keeps an estimated value of the item | |
 | Keeps a comment of the item | |
+| Keeps a model of the item | |
+| Keeps associated photos of the item | |
+| Keeps associated tags of the item | |
 | Provide methods to manipulate or retrieve data | |
 | Provide methods to compare items (e.g., by date, description) | |
 
@@ -17,9 +20,14 @@
 |------------------|---------------|
 | Fetch items from Firebase Firestore | HouseHoldItem |
 | Add, update, or delete items in Firestore | FirebaseFirestore |
+| Add, update, or delete photographs in Firestore | Tag |
+| Add, update, or delete tags in Firestore | HouseHoldItemDetailFragment |
 | Fetch items by date range | |
 | Fetch items by description keywords | |
 | Fetch items by make | |
+| Fetch items by tags | |
+| Add tags to items (Firestore) | |
+| Remove tags from items (Firestore) | | 
 
 ## HouseHoldItemsViewModel
 | Responsibilities | Collaborators |
@@ -33,6 +41,8 @@
 | Filter by date range | | 
 | Filter by description keywords | |
 | Filter by make | |
+| Filter by tags | |
+| Apply tags to selected items | | 
 
 ## HouseHoldItemsAdapter 
 | Responsibilities | Collaborators |
@@ -59,3 +69,62 @@
 | Allow item deletion | |
 | Changes in the item is informed to HouseHoldItemsViewModel | |
 | Validate edits made to the item values | |
+| Allow attaching photos to the item | |
+| Allow detaching photos from the item | |
+
+## Tag
+
+| Responsibilities | Collaborators |
+|------------------|---------------|
+| Keeps tag name/label | HouseHoldItem |
+| Keeps associated items | |
+| Provide methods to manipulate or retrieve data | |
+| Validate tag name/label | |
+
+# Scanning
+
+## ScannerService
+| Responsibilities | Collaborators |
+|------------------|---------------|
+| Capture image from camera | ImageProcessingService |
+| Extract serial number from image | BarcodeDatabaseService |
+| Extract barcode from image | |
+| Retrieve product information based on barcode | |
+
+## ImageProcessingService
+| Responsibilities | Collaborators |
+|------------------|---------------|
+| Process image to detect and extract serial number | ScannerService |
+| Detect and decode barcode from image | |
+
+## BarcodeDatabaseService 
+| Responsibilities | Collaborators |
+|------------------|---------------|
+| Provide product information based on decoded barcode | ScannerService | 
+
+
+# User Profile
+
+## UserProfile
+| Responsibilities | Collaborators |
+|------------------|---------------|
+| Store users unique username | UserProfileRepository |
+| Manage profile information | AuthenticationService |
+| Get and set UID linked with Firebase Auth | |
+
+
+## UserProfileRepository
+| Responsibilities | Collaborators |
+|------------------|---------------|
+| Fetch user profile from Firebase Firestore | UserProfile |
+| Add, update user profile in Firestore | FirebaseFirestore | FirebaseFirestore
+| Save new user profile after registration | AuthenticationService | 
+
+## AuthenticationService
+| Responsibilities | Collaborators |
+|------------------|---------------|
+| Register new users using Firebase Auth | UserProfileRepository |
+| Login users using Firebase Auth | UserProfile |
+| Logout users using Firebase Auth | |
+| Fetch current user UID | |
+| Verify Firebase Auth tokens/credentials | |
