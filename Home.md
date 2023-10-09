@@ -20,4 +20,4 @@ Welcome to the Javenture wiki!
   - [Product Backlog](https://github.com/orgs/CMPUT301F23T23/projects/3)
   - UI Mockups  
   - Storyboard
-  - CRC Cards
+  - [CRC Cards](https://github.com/CMPUT301F23T23/Javenture/wiki/Part-2:-CRC-Cards)
