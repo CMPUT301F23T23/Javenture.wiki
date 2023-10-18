@@ -18,6 +18,6 @@ Welcome to the Javenture wiki!
   - [team.txt](https://github.com/CMPUT301F23T23/Javenture/blob/main/doc/team.txt)
 - Part 2:
   - [Product Backlog](https://github.com/orgs/CMPUT301F23T23/projects/3)
-  - [UI Mockups](https://github.com/CMPUT301F23T23/Javenture/wiki/Part-2:-Storyboard-Sequences)
-  - [Storyboard](https://github.com/CMPUT301F23T23/Javenture/wiki/Part-2:-UI-Mockups)
+  - [UI Mockups](https://github.com/CMPUT301F23T23/Javenture/wiki/Part-2:-UI-Mockups)
+  - [Storyboard](https://github.com/CMPUT301F23T23/Javenture/wiki/Part-2:-Storyboard-Sequences)
   - [CRC Cards](https://github.com/CMPUT301F23T23/Javenture/wiki/Part-2:-CRC-Cards)
