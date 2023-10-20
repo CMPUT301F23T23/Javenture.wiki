@@ -128,3 +128,22 @@
 | Logout users using Firebase Auth | |
 | Fetch current user UID | |
 | Verify Firebase Auth tokens/credentials | |
+
+## LoginFragment
+| Responsibilities | Collaborators |
+|------------------|---------------|
+| Display login form to user | AuthenticationService |
+| Collect user input (e.g. username, password) | |
+| Invoke login on AuthenticationService | |
+| Handle login success/failure and show appropriate feedback |
+| Navigate to main app area upon successful login | |
+
+## LoginFragment
+| Responsibilities | Collaborators |
+|------------------|---------------|
+| Display registration form to user | AuthenticationService |
+| Collect user input (e.g. username, password, confirm password, etc.) | |
+| Validate input data (e.g. password match, username uniqueness, etc.) | |
+| Invoke registration on AuthenticationService | |
+| Handle registration success/failure and show appropriate feedback | |
+| Navigate to login screen on successful registration | |
