@@ -9,7 +9,12 @@
 - [x] Frank
 
 ## Progress
-- Everyone added user stories into the product backlog
+- Qingrou: add user stories into Issues and update backlog
+- Jimmy: add user stories into Issues and update backlog
+- Ruilin: add user stories into Issues and update backlog
+- Jiaqi: add user stories into Issues and update backlog
+- Yicheng: add user stories into Issues and update backlog
+- Frank: add user stories into Issues and update backlog
 
 ## What To Work On
 - Qingrou, Jimmy, Ruilin: Designing UIs
