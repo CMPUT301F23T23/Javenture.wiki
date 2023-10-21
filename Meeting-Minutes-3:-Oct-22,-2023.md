@@ -1,4 +1,4 @@
-# Meeting Minutes 2: Oct 12, 2023
+# Meeting Minutes 3: Oct 22, 2023
 
 ## Attendance
 - [x] Qingrou
