@@ -9,9 +9,9 @@
 - [x] Frank
 
 ## Progress
-- Qingrou:
+- Qingrou: US 02.01.01
 - Jimmy:
-- Ruilin: 
+- Ruilin: US 01.01.01
 - Jiaqi: US 06.01.01
 - Yicheng: 
 - Frank: 
