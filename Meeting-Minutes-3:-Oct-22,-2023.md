@@ -10,11 +10,11 @@
 
 ## Progress
 - Qingrou: US 02.01.01
-- Jimmy:
+- Jimmy: US
 - Ruilin: US 01.01.01
 - Jiaqi: US 06.01.01
-- Yicheng: 
-- Frank: 
+- Yicheng: US
+- Frank: US
 
 ## What To Work On
 - Qingrou: 
