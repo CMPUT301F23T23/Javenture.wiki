@@ -1,3 +1,3 @@
 ![UI Mockups](https://github.com/CMPUT301F23T23/Javenture/blob/main/doc/ui-mockups.png)
 
-![Download the PDF version for better clarity](https://github.com/CMPUT301F23T23/Javenture/blob/main/doc/ui-mockups.pdf)
+[Download the PDF version for better clarity](https://github.com/CMPUT301F23T23/Javenture/blob/main/doc/ui-mockups.pdf)
