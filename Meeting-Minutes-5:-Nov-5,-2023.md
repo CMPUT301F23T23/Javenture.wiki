@@ -10,26 +10,31 @@ Meeting Minutes 5: Nov 5, 2023
 
 ## Progress
 - Qingrou: 
-    - US 03.01.01
-    - Implemented Tag class.
+    - US 02.04.01
+    - Filter items by tags.
 - Jimmy: 
-    - US 03.02.01
-    - Input field for tags in Add/Edit item fragment.
-    - User can assign unique tags to an item.
+    - US 02.07.01
+    - Filter items by a make keyword.
 - Ruilin: 
-    - US 03.03.01
-    - In multi-selection mode, user can assign tags to selected items at once.
+    - US 03.04.01
+    - Sort items by tags. 
+    - If a document has multiple tags, the first tag in alphabetical order is used for sorting.
+    - Documents that do not contain any tags are placed at the end of the list.
 - Jiaqi: 
-    - Added an issue about project part 2 UI feedback.
+    - US 02.04.01
+    - Sort items by date, description, make, or estimated value.
 - Yicheng: 
-    - Implemented UI for Sort and Filter page together with Frank.
+    - US 02.05.01
+    - Filter items by date range.
 - Frank: 
-    - Implemented UI for Sort and Filter page together with Yicheng.
+    - US 02.06.01 
+    - Filter items by description keywords
+    - Implemented UIs for Sort and Filter bottom sheet.
 
 ## What To Work On
-- Qingrou: Apply feedback on UI Mockups
-- Jimmy: Apply feedback on Storyboard
-- Ruilin: Start working on UML diagram
-- Jiaqi: US 02.04.01
-- Yicheng: US 02.05.01
-- Frank: US 02.06.01
+- Qingrou: Apply feedback on UI Mockups, test cases, UML diagram
+- Jimmy: Apply feedback on Storyboard, test cases, UML diagram
+- Ruilin: UML diagram, test cases
+- Jiaqi: CRC cards, test cases, UML diagram
+- Yicheng: Apply feedback on UI Mockups, test cases, UML diagram
+- Frank: Apply feedback on Storyboard, test cases, UML diagram
