@@ -106,7 +106,7 @@
 ## BarcodeDatabaseService 
 | Responsibilities | Collaborators |
 |------------------|---------------|
-| Retrieve product information based on decoded barcode | 
+| Retrieve product information from database using decoded barcode | 
 
 
 # User Profile
