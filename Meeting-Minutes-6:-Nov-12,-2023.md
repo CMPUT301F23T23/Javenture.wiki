@@ -1,4 +1,4 @@
-Meeting Minutes 5: Nov 5, 2023
+Meeting Minutes 6: Nov 12, 2023
 
 ## Attendance
 - [x] Qingrou
