@@ -9,4 +9,3 @@ Meeting Minutes 6: Nov 12, 2023
 - [x] Frank
 
 ## Progress
-Everyone took a break because it was reading week.
