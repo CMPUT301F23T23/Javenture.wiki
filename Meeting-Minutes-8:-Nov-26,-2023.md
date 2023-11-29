@@ -30,7 +30,10 @@
     - Fix intent test cases for add/delete an item.
 
 ## What To Work On
-- Qingrou: Apply feedback on UI Mockups, test cases, UML diagram
+- Qingrou: 
+    - Apply feedback on UIs
+    - Update and fix test cases
+    - UML diagram
 - Jimmy: 
     - Add unit tests.
     - Update UML diagram, CRC cards.
