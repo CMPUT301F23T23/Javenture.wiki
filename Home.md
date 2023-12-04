@@ -34,4 +34,8 @@ Welcome to the Javenture wiki!
   - [Storyboard](https://github.com/CMPUT301F23T23/Javenture/wiki/Part-3:-Storyboard-Sequences)
   - [CRC Cards](https://github.com/CMPUT301F23T23/Javenture/wiki/Part-3:-CRC-Cards)
   - [UML Diagram](https://github.com/CMPUT301F23T23/Javenture/wiki/Part-3:-UML-Diagram)
-
+- Part 4:
+  - [UI Mockups](https://github.com/CMPUT301F23T23/Javenture/wiki/Part-4:-UI-Mockups)
+  - [Storyboard](https://github.com/CMPUT301F23T23/Javenture/wiki/Part-4:-Storyboard-Sequences)
+  - [CRC Cards](https://github.com/CMPUT301F23T23/Javenture/wiki/Part-4:-CRC-Cards)
+  - [UML Diagram](https://github.com/CMPUT301F23T23/Javenture/wiki/Part-4:-UML-Diagram)
