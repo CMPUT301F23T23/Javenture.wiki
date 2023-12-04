@@ -19,6 +19,7 @@ Welcome to the Javenture wiki!
 6. [November 12, 2023](https://github.com/CMPUT301F23T23/Javenture/wiki/Meeting-Minutes-6:-Nov-12,-2023)
 7. [November 19, 2023](https://github.com/CMPUT301F23T23/Javenture/wiki/Meeting-Minutes-7:-Nov-19,-2023)
 8. [November 26, 2023](https://github.com/CMPUT301F23T23/Javenture/wiki/Meeting-Minutes-8:-Nov-26,-2023)
+9. [December 3, 2023](https://github.com/CMPUT301F23T23/Javenture/wiki/Meeting-Minutes-9:-Dec-3,-2023)
 
 
 # Project Milestones
